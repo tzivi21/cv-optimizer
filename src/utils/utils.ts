@@ -1,15 +1,11 @@
-import { client } from "./client.js";
-import { model, max_tokens } from "./constants.js";
+import { genAI } from "../model/client.js";
+import { model } from "../constants/constants.js";
 
 export async function callModel(prompt: string): Promise<string> {
-    const response = await client.messages.create({
-        model,
-        max_tokens,
-        messages: [{ role: "user", content: prompt }],
-    });
-
-    const content = response.content[0];
-    if (content?.type === "text") return content.text;
+    const geminiModel = genAI.getGenerativeModel({ model });
+    const result = await geminiModel.generateContent(prompt);
+    const text = result.response.text();
+    if (text) return text;
     throw new Error("Unexpected response format");
 }
 

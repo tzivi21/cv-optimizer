@@ -12,7 +12,8 @@
       "Bash(mv ai-cv-agent/package.json package.json)",
       "Bash(mv ai-cv-agent/package-lock.json package-lock.json)",
       "Bash(mv ai-cv-agent/tsconfig.json tsconfig.json)",
-      "Bash(mv ai-cv-agent/src src)"
+      "Bash(mv ai-cv-agent/src src)",
+      "mcp__ide__getDiagnostics"
     ]
   }
 }

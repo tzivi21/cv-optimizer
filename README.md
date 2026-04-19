@@ -1,12 +1,12 @@
 # AI CV Optimizer
 
-An intelligent CV optimization tool powered by Claude AI that tailors your resume to match specific job descriptions. Automatically extract relevant keywords and enhance your CV to increase your chances of getting shortlisted.
+An intelligent CV optimization tool powered by OpenAI that tailors your resume to match specific job descriptions. Automatically extract relevant keywords and enhance your CV to increase your chances of getting shortlisted.
 
 ## Features
 
 - **Intelligent Keyword Extraction**: Analyzes job descriptions to identify key skills and requirements
 - **CV Optimization**: Rewrites your CV to align with job-specific keywords and requirements
-- **AI-Powered**: Uses Claude AI for natural language processing and intelligent matching
+- **AI-Powered**: Uses OpenAI models for natural language processing and intelligent matching
 - **TypeScript Support**: Fully typed for better development experience
 - **Environment Configuration**: Easy setup with environment variables
 
@@ -14,7 +14,7 @@ An intelligent CV optimization tool powered by Claude AI that tailors your resum
 
 - Node.js (v16 or higher recommended)
 - npm or yarn package manager
-- An Anthropic API key (get one at [https://console.anthropic.com](https://console.anthropic.com))
+- An OpenAI API key (get one at [https://platform.openai.com/api-keys](https://platform.openai.com/api-keys))
 
 ## Installation
 
@@ -29,9 +29,9 @@ An intelligent CV optimization tool powered by Claude AI that tailors your resum
    ```
 
 3. **Set up environment variables:**
-   Create a `.env` file in the project root and add your Anthropic API key:
+   Create a `.env` file in the project root and add your OpenAI API key:
    ```env
-   ANTHROPIC_API_KEY=your_api_key_here
+   OPENAI_API_KEY=your_api_key_here
    ```
 
 ## Usage
@@ -93,13 +93,13 @@ cv-optimizer/
 
 The project uses the following key files:
 
-- **`.env`**: Store your Anthropic API key and other sensitive configuration
+- **`.env`**: Store your OpenAI API key and other sensitive configuration
 - **`tsconfig.json`**: TypeScript compiler options
 - **`package.json`**: Project metadata, dependencies, and scripts
 
 ## Dependencies
 
-- **@anthropic-ai/sdk**: Official Anthropic Claude API client
+- **openai**: Official OpenAI API client
 - **dotenv**: Environment variable management
 - **typescript**: TypeScript language support
 - **ts-node**: TypeScript execution for Node.js
@@ -107,18 +107,18 @@ The project uses the following key files:
 
 ## API Configuration
 
-The project uses the Anthropic Claude API. Make sure your `.env` file contains:
+The project uses the OpenAI Responses API. Make sure your `.env` file contains:
 
 ```env
-ANTHROPIC_API_KEY=sk-ant-... (your actual API key)
+OPENAI_API_KEY=sk-... (your actual API key)
 ```
 
 ## Troubleshooting
 
 ### "API key not found" error
 - Ensure your `.env` file exists in the project root
-- Verify the `ANTHROPIC_API_KEY` variable is set correctly
-- The key should start with `sk-ant-`
+- Verify the `OPENAI_API_KEY` variable is set correctly
+- The key should start with `sk-`
 
 ### Module resolution issues
 - Make sure all dependencies are installed: `npm install`
@@ -134,9 +134,9 @@ ISC
 
 ## Support
 
-For issues or questions about the Anthropic API, visit:
-- [Anthropic Documentation](https://docs.anthropic.com)
-- [Claude API Reference](https://docs.anthropic.com/claude/reference)
+For issues or questions about the OpenAI API, visit:
+- [OpenAI API Documentation](https://platform.openai.com/docs)
+- [Responses API Guide](https://platform.openai.com/docs/guides/responses-vs-chat-completions)
 
 ---
 

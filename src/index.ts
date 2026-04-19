@@ -4,13 +4,23 @@ import { optimizeCV } from "./agent.js";
 (async () => {
     try {
         const cv = `
-Frontend developer with experience in React and JavaScript.
-Worked on building UI components and REST API integrations.
+Frontend Developer with 2 years of experience.
+
+- Developed UI components using React and JavaScript
+- Worked with REST APIs
+- Built responsive web pages
+- Collaborated with designers and backend developers
 `;
 
         const jobDescription = `
-We are looking for a Frontend Developer with experience in React, TypeScript,
-and working with REST APIs. ידע ב-UX יתרון.
+We are looking for a Frontend Developer with experience in React, TypeScript, and modern frontend tools.
+
+Requirements:
+- Strong experience with React
+- Experience with TypeScript
+- Familiarity with REST APIs
+- Understanding of responsive design
+- Experience working in agile teams
 `;
 
         const result = await optimizeCV(cv, jobDescription);
